@@ -1,0 +1,27 @@
+[build-system]
+requires = [
+    "setuptools>=61.0",
+    "wheel",
+    "build"
+]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gemclip"
+version = "0.1.0"
+description = "Terminal clipboard -> Gemini Code Generator Tool"
+authors = [{name = "SpreadSheets600"}]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "google-generativeai>=0.7.0",
+  "pyperclip>=1.8.2",
+  "keyboard>=0.13.5",
+  "rich>=13.7.0"
+]
+
+[project.scripts]
+gemclip = "gemclip.main:run"
+
+[tool.setuptools.packages.find]
+where = ["src"]
